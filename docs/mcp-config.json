@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "codegraph-memory-lite": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "codegraph_memory_mcp_lite.server",
+        "serve"
+      ],
+      "env": {
+        "CODEGRAPH_MEMORY_DB": "/absolute/path/to/codegraph-memory.sqlite"
+      }
+    }
+  }
+}

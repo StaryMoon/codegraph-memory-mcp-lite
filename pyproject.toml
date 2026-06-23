@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codegraph-memory-mcp-lite"
+version = "0.1.0"
+description = "Local-first MCP-style code memory with file search, Python symbols, and import graph."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Minghao Liu"}]
+keywords = ["mcp", "codegraph", "sqlite", "fts", "ai-agent", "research-tools"]
+dependencies = []
+
+[project.scripts]
+codegraph-memory = "codegraph_memory_mcp_lite.server:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["codegraph_memory_mcp_lite*"]
