@@ -6,6 +6,12 @@
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](pyproject.toml)
 [![SQLite FTS](https://img.shields.io/badge/search-SQLite%20FTS5-purple)](#features)
 
+<p align="center">
+  <img src="assets/screenshots/mcp-reference.png" alt="Open-source developer tooling public page screenshot" width="880">
+</p>
+
+<sub>Image source: public Model Context Protocol homepage screenshot, [https://modelcontextprotocol.io/](https://modelcontextprotocol.io/). Used as a visual reference for local code-indexing and agent-tool workflows.</sub>
+
 Research codebases are often small enough that a heavyweight code intelligence stack is overkill, but large enough that agents lose track of modules, configs, training scripts, and README claims. This project provides a tiny local codegraph memory layer for AI agents. It indexes a repository, extracts Python classes/functions/imports with the standard `ast` module, stores file text in SQLite FTS, and exposes MCP-style tools over stdio.
 
 If this helps your agent understand a research repo faster, a star helps other builders discover it.
